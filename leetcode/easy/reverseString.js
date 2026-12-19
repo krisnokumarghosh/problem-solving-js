@@ -67,7 +67,7 @@
 //   return s;
 // };
 
-// -----------------Methode-4------------------------
+// -----------------Methode-5------------------------
 
 const reverseString = (s) => {
   return s.reverse();
